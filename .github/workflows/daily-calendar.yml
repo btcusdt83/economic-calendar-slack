@@ -2,7 +2,7 @@ name: Daily economic calendar to Slack
 
 on:
   schedule:
-    - cron: '3 8 * * *'
+    - cron: '3 8 * * 1-5'
       timezone: 'Europe/Stockholm'
   workflow_dispatch:
 
